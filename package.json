@@ -19,7 +19,7 @@
   "devDependencies": {
     "@cucumber/cucumber": "^10.0.1",
     "@playwright/test": "^1.39.0",
-    "@types/node": "^20.9.0",
+    "@types/node": "^20.19.41",
     "cross-env": "^7.0.3",
     "dotenv": "^16.3.1",
     "multiple-cucumber-html-reporter": "^3.5.0",
